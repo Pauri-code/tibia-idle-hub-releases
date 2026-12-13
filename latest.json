@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "tag": "v1.4.0",
-  "releaseNotes": "Sidebar unificado con todos tus personajes y boton Anadir ventana, clic en tarjeta para mostrar/minimizar, layout modular automatico (1=completa, 2=mitad/mitad, 3=1 arriba + 2 abajo, 4=2x2, 5+=crea Pantalla 2 automaticamente) y fix del z-index en el modal de Cuentas.",
-  "assetName": "Tibia-Idle-Hub-Setup-1.4.0.exe",
-  "assetSize": 121988352,
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v1.4.0/Tibia-Idle-Hub-Setup-1.4.0.exe",
-  "publishedAt": "2026-12-13T00:36:24.898Z"
+  "version": "1.5.0",
+  "tag": "v1.5.0",
+  "releaseNotes": "• Multi-idioma completo (Espanol, English, Polski y Portugues BR) en Launcher y Configuracion.\n• Drag & Drop en el Sidebar para reordenar personajes (solo cuando estan minimizados).\n• Boton global Silenciar todas (Mute All) en la barra superior.\n• Fix de nivel en vivo (lee siempre la barra de XP actualizada y no se queda congelado).\n• Fix de seguridad en Mis Cuentas (bloqueo estricto del boton Show de contrasena y nombres de creacion de personaje).",
+  "assetName": "Tibia-Idle-Hub-Setup-1.5.0.exe",
+  "assetSize": 121994038,
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v1.5.0/Tibia-Idle-Hub-Setup-1.5.0.exe",
+  "publishedAt": "2026-12-13T01:09:03.641Z"
 }
