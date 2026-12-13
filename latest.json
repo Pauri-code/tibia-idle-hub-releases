@@ -1,9 +1,9 @@
 {
-  "version": "1.3.2",
-  "tag": "v1.3.2",
-  "releaseNotes": "Limpieza visual del footer inferior (eliminados los botones P1.1-P1.4 redundantes). Prueba de auto-actualizacion automatica.",
-  "assetName": "Tibia-Idle-Hub-Setup-1.3.2.exe",
-  "assetSize": 121988619,
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v1.3.2/Tibia-Idle-Hub-Setup-1.3.2.exe",
-  "publishedAt": "2026-12-13T00:12:53.930Z"
+  "version": "1.4.0",
+  "tag": "v1.4.0",
+  "releaseNotes": "Sidebar unificado con todos tus personajes y boton Anadir ventana, clic en tarjeta para mostrar/minimizar, layout modular automatico (1=completa, 2=mitad/mitad, 3=1 arriba + 2 abajo, 4=2x2, 5+=crea Pantalla 2 automaticamente) y fix del z-index en el modal de Cuentas.",
+  "assetName": "Tibia-Idle-Hub-Setup-1.4.0.exe",
+  "assetSize": 121988352,
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v1.4.0/Tibia-Idle-Hub-Setup-1.4.0.exe",
+  "publishedAt": "2026-12-13T00:36:24.898Z"
 }
