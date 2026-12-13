@@ -1,0 +1,9 @@
+{
+  "version": "1.3.1",
+  "tag": "v1.3.1",
+  "releaseNotes": "Solucionado GitHub API HTTP 403 en el actualizador (ahora usa latest.json sin limites de IP/CG-NAT), Hub Multi-Pagina infinito (1, 2, 3, 4... +), Mis Cuentas persistente en disco y lectura de Experience/hour.",
+  "assetName": "Tibia-Idle-Hub-Setup-1.3.1.exe",
+  "assetSize": 121988772,
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v1.3.1/Tibia-Idle-Hub-Setup-1.3.1.exe",
+  "publishedAt": "2026-12-13T00:07:13.863Z"
+}
