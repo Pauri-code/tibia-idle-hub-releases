@@ -1,9 +1,9 @@
 {
-  "version": "0.5.1",
-  "tag": "v0.5.1",
-  "releaseNotes": "^-^ Rebranding^ completo^ a^ Harmonia^ Hub:^ nuevo^ logo^ en^ escritorio,^ barra^ de^ tareas^ y^ bandeja^ +^ Launcher^ rediseñado",
-  "assetName": "Harmonia-Hub-Setup-0.5.1.exe",
-  "assetSize": 123187645,
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.1/Harmonia-Hub-Setup-0.5.1.exe",
-  "publishedAt": "2026-12-14T22:39:29.879Z"
+  "version": "0.5.2",
+  "tag": "v0.5.2",
+  "releaseNotes": "- Nuevo icono transparente de Harmonia Hub en escritorio, barra de tareas, bandeja y Launcher\n- Launcher reorganizado y centrado con diseño unificado y notas del parche limpias\n- Botón X minimiza a la bandeja del sistema sin desconectar tus cuentas\n- Auto-actualizador con reapertura automática al terminar de instalar\n- Modo simple con telemetría en vivo (Oro/h, XP/h, Profit/h y Loot)",
+  "assetName": "Harmonia-Hub-Setup-0.5.2.exe",
+  "assetSize": 122995915,
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.2/Harmonia-Hub-Setup-0.5.2.exe",
+  "publishedAt": "2026-12-14T22:58:49.460Z"
 }
