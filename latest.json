@@ -1,10 +1,10 @@
 {
-  "version": "0.5.4",
-  "tag": "v0.5.4",
-  "releaseNotes": "## Novedades de Harmonia Hub v0.5.4\n\n- **Corrección de tiempo de Training (`Free training hour`):** arreglado el lector para capturar exactamente el tiempo restante de training (`30m`, `1h`, etc.) en lugar de mostrar `0m`, y reforzada la lectura de `Hunting time`.\n- **Numeración visual ordenada (`1, 2, 3...`):** al reordenar ventanas o aplicar un filtro de ordenación, el número en la tarjeta y en la barra de la ventana refleja siempre su posición visual sin perder la sesión ni las cuentas guardadas.\n- **Recarga de ventanas corregida:** `Recargar ventana` y `Recargar visibles` ahora fuerzan una recarga limpia sin caché aunque el juego bloquee `beforeunload`.\n- **Actualizador corregido:** arreglada la descarga automática en 1 clic desde el Launcher.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.4.exe`):**\n`95ea6591d5bd6a4e25ac0c8fd87bd8c923f93cb17f3292c5f5a68ca7f83e987f`",
-  "assetName": "Harmonia-Hub-Setup-0.5.4.exe",
-  "assetSize": 122465138,
-  "sha256": "95ea6591d5bd6a4e25ac0c8fd87bd8c923f93cb17f3292c5f5a68ca7f83e987f",
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.4/Harmonia-Hub-Setup-0.5.4.exe",
-  "publishedAt": "2026-12-17T11:42:44.276Z"
+  "version": "0.5.5",
+  "tag": "v0.5.5",
+  "releaseNotes": "## Novedades de Harmonia Hub v0.5.5\n\n- **Tiempos de Hunting y Varita rediseñados para todos los layouts (`1x1`, `1+2`, `2x2`, minimizadas y Modo Simple):**\n  - Lee en directo `Hunting time`, `of hunting left` y la píldora compacta `Xh Ym left` (ignorando boosts desplegados y estimaciones de supplies).\n  - Lee en directo tanto `Free training hour · Xm left` como la píldora compacta `Xm free hour` y varitas activas cuando la hora gratis está en `0m`.\n  - En la Casa en formato compacto (donde el juego oculta ambos contadores), calcula automáticamente en vivo la recarga de descanso (`+45 min/h` Premium / `+30 min/h` Free) y mantiene el tiempo restante de varita guardado por personaje.\n- **Telemetría completa y ahorro real en ventanas minimizadas:** las ventanas minimizadas u ocultas mantienen ahora un viewport virtual de escritorio (`1360x820`) para conservar las 3 columnas montadas, bajando automáticamente a 1 FPS y limpiando caché de sprites/imágenes para ahorrar RAM y CPU.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.5.exe`):**\n`4770b5d0758726cdb762ba439b49b4e6e83d056fc79687d354adb7f477024b5d`",
+  "assetName": "Harmonia-Hub-Setup-0.5.5.exe",
+  "assetSize": 122466491,
+  "sha256": "4770b5d0758726cdb762ba439b49b4e6e83d056fc79687d354adb7f477024b5d",
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.5/Harmonia-Hub-Setup-0.5.5.exe",
+  "publishedAt": "2026-12-17T19:55:59.470Z"
 }
