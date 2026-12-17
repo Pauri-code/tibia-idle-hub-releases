@@ -1,10 +1,10 @@
 {
-  "version": "0.5.3",
-  "tag": "v0.5.3",
-  "releaseNotes": "## Novedades de Harmonia Hub v0.5.3\n\n- **Sistema de licencias activado:** validación segura por PC (HWID) con firma criptográfica Ed25519.\n- **Filtro de ordenación en Personajes:** ordena tus tarjetas por Nivel, Stamina, Vocación, Profit/h, XP/h, Banco, Loot o Training (con botón Ascendente / Descendente y opción **Sin orden** para volver a tu orden manual).\n- **Tiempo restante de Training:** visible en cada tarjeta justo debajo de `Loot`.\n- **Corrección de Stamina:** solucionado el descuadre que mostraba temporizadores de boosts, buffs o training como si fueran stamina de caza, y mejorado el cálculo de fallback cuando las ventanas están compactas.\n- **Versión visible en el Hub:** indicador de versión actual abajo a la derecha.\n- **Seguridad y empaquetado:** paquete ASAR con verificación de integridad, Electron Fuses y endurecimiento general.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.3.exe`):**\n`410b7294c0bc0abe612ca82f5921b4f56dc0fae4101a3f8d8ec253de56a674b4`",
-  "assetName": "Harmonia-Hub-Setup-0.5.3.exe",
-  "assetSize": 122464999,
-  "sha256": "410b7294c0bc0abe612ca82f5921b4f56dc0fae4101a3f8d8ec253de56a674b4",
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.3/Harmonia-Hub-Setup-0.5.3.exe",
-  "publishedAt": "2026-12-17T11:16:19.623Z"
+  "version": "0.5.4",
+  "tag": "v0.5.4",
+  "releaseNotes": "## Novedades de Harmonia Hub v0.5.4\n\n- **Corrección de tiempo de Training (`Free training hour`):** arreglado el lector para capturar exactamente el tiempo restante de training (`30m`, `1h`, etc.) en lugar de mostrar `0m`, y reforzada la lectura de `Hunting time`.\n- **Numeración visual ordenada (`1, 2, 3...`):** al reordenar ventanas o aplicar un filtro de ordenación, el número en la tarjeta y en la barra de la ventana refleja siempre su posición visual sin perder la sesión ni las cuentas guardadas.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.4.exe`):**\n`54f2452ec79b733071e7c9e33d462776acc25ac2bf0c1d54ea6576365e538d23`",
+  "assetName": "Harmonia-Hub-Setup-0.5.4.exe",
+  "assetSize": 122465151,
+  "sha256": "54f2452ec79b733071e7c9e33d462776acc25ac2bf0c1d54ea6576365e538d23",
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.4/Harmonia-Hub-Setup-0.5.4.exe",
+  "publishedAt": "2026-12-17T11:30:42.973Z"
 }
