@@ -1,10 +1,10 @@
 {
   "version": "0.5.4",
   "tag": "v0.5.4",
-  "releaseNotes": "## Novedades de Harmonia Hub v0.5.4\n\n- **Corrección de tiempo de Training (`Free training hour`):** arreglado el lector para capturar exactamente el tiempo restante de training (`30m`, `1h`, etc.) en lugar de mostrar `0m`, y reforzada la lectura de `Hunting time`.\n- **Numeración visual ordenada (`1, 2, 3...`):** al reordenar ventanas o aplicar un filtro de ordenación, el número en la tarjeta y en la barra de la ventana refleja siempre su posición visual sin perder la sesión ni las cuentas guardadas.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.4.exe`):**\n`5dd7ce580e34e5cc0e763ce267ee2f2c8747859318e290ab3556985ee88899cd`",
+  "releaseNotes": "## Novedades de Harmonia Hub v0.5.4\n\n- **Corrección de tiempo de Training (`Free training hour`):** arreglado el lector para capturar exactamente el tiempo restante de training (`30m`, `1h`, etc.) en lugar de mostrar `0m`, y reforzada la lectura de `Hunting time`.\n- **Numeración visual ordenada (`1, 2, 3...`):** al reordenar ventanas o aplicar un filtro de ordenación, el número en la tarjeta y en la barra de la ventana refleja siempre su posición visual sin perder la sesión ni las cuentas guardadas.\n- **Recarga de ventanas corregida:** `Recargar ventana` y `Recargar visibles` ahora fuerzan una recarga limpia sin caché aunque el juego bloquee `beforeunload`.\n- **Actualizador corregido:** arreglada la descarga automática en 1 clic desde el Launcher.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.4.exe`):**\n`95ea6591d5bd6a4e25ac0c8fd87bd8c923f93cb17f3292c5f5a68ca7f83e987f`",
   "assetName": "Harmonia-Hub-Setup-0.5.4.exe",
-  "assetSize": 122465041,
-  "sha256": "5dd7ce580e34e5cc0e763ce267ee2f2c8747859318e290ab3556985ee88899cd",
+  "assetSize": 122465138,
+  "sha256": "95ea6591d5bd6a4e25ac0c8fd87bd8c923f93cb17f3292c5f5a68ca7f83e987f",
   "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.4/Harmonia-Hub-Setup-0.5.4.exe",
-  "publishedAt": "2026-12-17T11:34:01.487Z"
+  "publishedAt": "2026-12-17T11:42:44.276Z"
 }
