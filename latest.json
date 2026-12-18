@@ -1,10 +1,10 @@
 {
-  "version": "0.5.5",
-  "tag": "v0.5.5",
-  "releaseNotes": "## Novedades de Harmonia Hub v0.5.5\n\n- **Tiempos de Hunting y Varita rediseñados para todos los layouts (`1x1`, `1+2`, `2x2`, minimizadas y Modo Simple):**\n  - Lee en directo `Hunting time`, `of hunting left` y la píldora compacta `Xh Ym left` (ignorando boosts desplegados y estimaciones de supplies).\n  - Lee en directo tanto `Free training hour · Xm left` como la píldora compacta `Xm free hour` y varitas activas cuando la hora gratis está en `0m`.\n  - En la Casa en formato compacto (donde el juego oculta ambos contadores), calcula automáticamente en vivo la recarga de descanso (`+45 min/h` Premium / `+30 min/h` Free) y mantiene el tiempo restante de varita guardado por personaje.\n- **Telemetría completa y ahorro real en ventanas minimizadas:** las ventanas minimizadas u ocultas mantienen ahora un viewport virtual de escritorio (`1360x820`) para conservar las 3 columnas montadas, bajando automáticamente a 1 FPS y limpiando caché de sprites/imágenes para ahorrar RAM y CPU.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.5.exe`):**\n`4770b5d0758726cdb762ba439b49b4e6e83d056fc79687d354adb7f477024b5d`",
-  "assetName": "Harmonia-Hub-Setup-0.5.5.exe",
-  "assetSize": 122466491,
-  "sha256": "4770b5d0758726cdb762ba439b49b4e6e83d056fc79687d354adb7f477024b5d",
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.5/Harmonia-Hub-Setup-0.5.5.exe",
-  "publishedAt": "2026-12-17T19:55:59.470Z"
+  "version": "0.5.6",
+  "tag": "v0.5.6",
+  "releaseNotes": "## Novedades de Harmonia Hub v0.5.6\n\n- **Lectura exacta de estamina al bajar de 1 hora (`0:08 LEFT · Hunting time is low`):** ahora lee directamente el contador `H:MM LEFT` de la tarjeta de aviso de estamina baja en cualquier tamaño de ventana.\n- **Corrección definitiva de desfase al salir de hunt hacia varita/casa:** `parseLabeledValue` ya no lee paneles ocultos (`display: none`) del hunt anterior en `textContent` que dejaban la estamina congelada (ej. `0m`, `29m`, `46m`) mientras el personaje ya estaba recargando en los dummies o en la casa.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.6.exe`):**\n`6ee6a3802384ba737853770a039da3934e39a8ac901a28bc8dc895c2c3ba44de`",
+  "assetName": "Harmonia-Hub-Setup-0.5.6.exe",
+  "assetSize": 122466541,
+  "sha256": "6ee6a3802384ba737853770a039da3934e39a8ac901a28bc8dc895c2c3ba44de",
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.6/Harmonia-Hub-Setup-0.5.6.exe",
+  "publishedAt": "2026-12-18T00:42:02.438Z"
 }
