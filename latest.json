@@ -1,10 +1,10 @@
 {
-  "version": "0.5.7",
-  "tag": "v0.5.7",
-  "releaseNotes": "## Novedades de Harmonia Hub v0.5.7\n\n- **Equipos en la barra lateral (Team 1, Team 2…):** agrupa automáticamente tus cuentas por zona de caza (o `teamId`), suma Profit/h y XP/h por equipo, permite arrastrar cuentas entre equipos, subir/bajar equipos enteros y alternar con la vista plana + ordenación.\n- **Extracción de estamina y varita a nivel de código (`WebSocket` + `fetch`):** lee los datos directamente del tráfico JSON del juego independientemente de si el personaje está en la casa, en training, cazando o minimizado.\n- **Recarga AFK desde `0m` corregida:** al terminar un hunt a `0m` y quedar AFK en `Prepare your next hunt`, detecta descanso real (ignorando el `[data-map]` oculto) y empieza a recargar la estamina en vivo de inmediato.\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.7.exe`):**\n`96aa3ebf6fc18b2a49ede5d2e44cb31d49aa71bc198679470672b1e371761911`",
-  "assetName": "Harmonia-Hub-Setup-0.5.7.exe",
-  "assetSize": 122470876,
-  "sha256": "96aa3ebf6fc18b2a49ede5d2e44cb31d49aa71bc198679470672b1e371761911",
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.7/Harmonia-Hub-Setup-0.5.7.exe",
-  "publishedAt": "2026-12-19T18:43:00.463Z"
+  "version": "0.5.8",
+  "tag": "v0.5.8",
+  "releaseNotes": "Actualización Harmonia Hub v0.5.8\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.8.exe`):**\n`be3581947e511b1987ac19067214bf725cd967e84edbee3813a0a75381048e70`",
+  "assetName": "Harmonia-Hub-Setup-0.5.8.exe",
+  "assetSize": 122473185,
+  "sha256": "be3581947e511b1987ac19067214bf725cd967e84edbee3813a0a75381048e70",
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.8/Harmonia-Hub-Setup-0.5.8.exe",
+  "publishedAt": "2026-12-19T19:24:57.582Z"
 }
