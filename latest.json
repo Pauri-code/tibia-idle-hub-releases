@@ -1,10 +1,10 @@
 {
-  "version": "0.5.8",
-  "tag": "v0.5.8",
-  "releaseNotes": "Actualización Harmonia Hub v0.5.8\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.8.exe`):**\n`be3581947e511b1987ac19067214bf725cd967e84edbee3813a0a75381048e70`",
-  "assetName": "Harmonia-Hub-Setup-0.5.8.exe",
-  "assetSize": 122473185,
-  "sha256": "be3581947e511b1987ac19067214bf725cd967e84edbee3813a0a75381048e70",
-  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.8/Harmonia-Hub-Setup-0.5.8.exe",
-  "publishedAt": "2026-12-19T19:24:57.582Z"
+  "version": "0.5.9",
+  "tag": "v0.5.9",
+  "releaseNotes": "Actualización Harmonia Hub v0.5.9\n\n---\n**Verificación SHA-256 (`Harmonia-Hub-Setup-0.5.9.exe`):**\n`5fa856037ee888bb346a432445e24e7475dc03c889dbdf33b431259373a56243`",
+  "assetName": "Harmonia-Hub-Setup-0.5.9.exe",
+  "assetSize": 122473232,
+  "sha256": "5fa856037ee888bb346a432445e24e7475dc03c889dbdf33b431259373a56243",
+  "downloadUrl": "https://github.com/Pauri-code/tibia-idle-hub-releases/releases/download/v0.5.9/Harmonia-Hub-Setup-0.5.9.exe",
+  "publishedAt": "2026-12-19T19:37:20.105Z"
 }
